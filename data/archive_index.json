@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-04",
+    "top20File": "data/2026-12-04_top20.json",
+    "count": 17,
+    "resourcesFile": "data/2026-12-04_resources.json",
+    "resourcesMarkdownFile": "data/2026-12-04_resources.md",
+    "resourceCount": 1,
+    "seasonalFile": "data/2026-12-04_seasonal.json",
+    "seasonalMarkdownFile": "data/2026-12-04_seasonal.md",
+    "seasonalCount": 2,
+    "totalCount": 481,
+    "duplicateCount": 169
+  },
+  {
     "date": "2026-12-02",
     "top20File": "data/2026-12-02_top20.json",
     "count": 20,
