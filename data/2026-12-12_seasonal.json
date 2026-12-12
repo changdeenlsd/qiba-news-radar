@@ -1,0 +1,97 @@
+[
+  {
+    "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+    "source": "ScienceDaily Mind & Brain",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+    "published_at": "2026-12-10T12:14:59+00:00",
+    "original_year": "",
+    "seasonal_window": "november_december",
+    "theme": "睡眠",
+    "seasonal_topics": [
+      "睡眠"
+    ],
+    "seasonal_score": 60,
+    "priority_score": 22,
+    "content_type": "近期文章",
+    "seasonal_reason": "当前时令窗口是november_december，这条内容与睡眠相关，适合作为近期家庭教育选题储备。",
+    "seasonal_qiba_angle": "七爸写法可从当前家庭最需要的时令问题切入，落到可执行的亲子沟通和学习安排。",
+    "topic_type": "seasonal_recent_analysis",
+    "is_evergreen_fallback": false,
+    "exclude_from_top20": false,
+    "stale_risk": "",
+    "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring persp",
+    "tags": [
+      "观察"
+    ],
+    "is_seasonal_pick": true,
+    "seasonal_period": "weekly",
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-13"
+  },
+  {
+    "title": "Low vitamin D levels may be costing you sleep every night",
+    "source": "ScienceDaily Mind & Brain",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+    "published_at": "2026-12-03T00:43:46+00:00",
+    "original_year": "",
+    "seasonal_window": "november_december",
+    "theme": "睡眠",
+    "seasonal_topics": [
+      "睡眠"
+    ],
+    "seasonal_score": 60,
+    "priority_score": 22,
+    "content_type": "近期文章",
+    "seasonal_reason": "当前时令窗口是november_december，这条内容与睡眠相关，适合作为近期家庭教育选题储备。",
+    "seasonal_qiba_angle": "七爸写法可从当前家庭最需要的时令问题切入，落到可执行的亲子沟通和学习安排。",
+    "topic_type": "seasonal_recent_analysis",
+    "is_evergreen_fallback": false,
+    "exclude_from_top20": false,
+    "stale_risk": "",
+    "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was a",
+    "tags": [
+      "观察"
+    ],
+    "is_seasonal_pick": true,
+    "seasonal_period": "weekly",
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-13"
+  },
+  {
+    "title": "What to Do (and Not Do) When Children Are Anxious",
+    "source": "Child Mind Institute",
+    "url": "https://childmind.org/article/what-to-do-and-not-do-when-children-are-anxious/",
+    "published_at": "2025-11-12",
+    "original_year": null,
+    "language": "English",
+    "region": "英文世界",
+    "seasonal_window": "november_december",
+    "theme": "考试焦虑 / 家长陪考 / 亲子沟通",
+    "seasonal_topics": [
+      "考试焦虑",
+      "家长陪考",
+      "亲子沟通",
+      "心理健康"
+    ],
+    "seasonal_score": 90,
+    "priority_score": 0,
+    "content_type": "经典重读",
+    "topic_type": "seasonal_evergreen_fallback",
+    "is_evergreen_fallback": true,
+    "exclude_from_top20": true,
+    "stale_risk": "low",
+    "seasonal_reason": "考试前后，孩子焦虑和父母过度保护每年都会出现，文章原则稳定。",
+    "seasonal_qiba_angle": "期末前，父母最该做的不是替孩子消灭焦虑，而是别把自己的焦虑放大给孩子。",
+    "summary": "考试前后，孩子焦虑和父母过度保护每年都会出现，文章原则稳定。",
+    "tags": [
+      "考试焦虑",
+      "家长陪考",
+      "亲子沟通",
+      "心理健康"
+    ],
+    "is_seasonal_pick": true,
+    "seasonal_period": "weekly",
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-13"
+  }
+]
